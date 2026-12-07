@@ -86,6 +86,7 @@
 ## String
 |  |
 | ------- |
+| [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
 | [1927-sum-game](https://github.com/raisahibb/practice-DSA/tree/master/1927-sum-game) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/raisahibb/practice-DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raisahibb/practice-DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -121,6 +122,7 @@
 | [0042-trapping-rain-water](https://github.com/raisahibb/practice-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
 | ------- |
@@ -181,4 +183,8 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
