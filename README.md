@@ -60,6 +60,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/raisahibb/practice-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/raisahibb/practice-DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/raisahibb/practice-DSA/tree/master/0724-find-pivot-index) |
+| [0746-min-cost-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0904-fruit-into-baskets](https://github.com/raisahibb/practice-DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/raisahibb/practice-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/raisahibb/practice-DSA/tree/master/1004-max-consecutive-ones-iii) |
@@ -122,6 +123,7 @@
 | [0042-trapping-rain-water](https://github.com/raisahibb/practice-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
