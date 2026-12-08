@@ -82,6 +82,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1927-sum-game](https://github.com/raisahibb/practice-DSA/tree/master/1927-sum-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/raisahibb/practice-DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## String
@@ -124,6 +125,7 @@
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0746-min-cost-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -185,6 +187,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Longest Common Subsequence
 |  |
 | ------- |
