@@ -93,6 +93,7 @@
 | [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
 | [1927-sum-game](https://github.com/raisahibb/practice-DSA/tree/master/1927-sum-game) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/raisahibb/practice-DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/raisahibb/practice-DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raisahibb/practice-DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Greedy
 |  |
