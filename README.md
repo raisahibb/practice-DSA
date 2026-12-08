@@ -68,6 +68,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/raisahibb/practice-DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/raisahibb/practice-DSA/tree/master/1109-corporate-flight-bookings) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/raisahibb/practice-DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/raisahibb/practice-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/raisahibb/practice-DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Hash Table
 |  |
@@ -99,6 +100,7 @@
 |  |
 | ------- |
 | [1927-sum-game](https://github.com/raisahibb/practice-DSA/tree/master/1927-sum-game) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/raisahibb/practice-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raisahibb/practice-DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Game Theory
 |  |
@@ -121,6 +123,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/raisahibb/practice-DSA/tree/master/0015-3sum) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/raisahibb/practice-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
