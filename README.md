@@ -58,6 +58,7 @@
 | [0213-house-robber-ii](https://github.com/raisahibb/practice-DSA/tree/master/0213-house-robber-ii) |
 | [0239-sliding-window-maximum](https://github.com/raisahibb/practice-DSA/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/raisahibb/practice-DSA/tree/master/0283-move-zeroes) |
+| [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
 | [0485-max-consecutive-ones](https://github.com/raisahibb/practice-DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/raisahibb/practice-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/raisahibb/practice-DSA/tree/master/0713-subarray-product-less-than-k) |
@@ -133,6 +134,7 @@
 | [0091-decode-ways](https://github.com/raisahibb/practice-DSA/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/raisahibb/practice-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/raisahibb/practice-DSA/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -202,4 +204,16 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
