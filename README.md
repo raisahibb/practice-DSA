@@ -53,6 +53,7 @@
 | [0001-two-sum](https://github.com/raisahibb/practice-DSA/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/raisahibb/practice-DSA/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/raisahibb/practice-DSA/tree/master/0042-trapping-rain-water) |
+| [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/raisahibb/practice-DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/raisahibb/practice-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/raisahibb/practice-DSA/tree/master/0198-house-robber) |
@@ -76,6 +77,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/raisahibb/practice-DSA/tree/main/0001-two-sum/) | Easy |
+| [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
 | [0560-subarray-sum-equals-k](https://github.com/raisahibb/practice-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/raisahibb/practice-DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/raisahibb/practice-DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -94,6 +96,7 @@
 |  |
 | ------- |
 | [0091-decode-ways](https://github.com/raisahibb/practice-DSA/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
 | [1143-longest-common-subsequence](https://github.com/raisahibb/practice-DSA/tree/master/1143-longest-common-subsequence) |
 | [1927-sum-game](https://github.com/raisahibb/practice-DSA/tree/master/1927-sum-game) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/raisahibb/practice-DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -133,6 +136,7 @@
 | [0042-trapping-rain-water](https://github.com/raisahibb/practice-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/raisahibb/practice-DSA/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/raisahibb/practice-DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/raisahibb/practice-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/raisahibb/practice-DSA/tree/master/0213-house-robber-ii) |
@@ -200,6 +204,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/raisahibb/practice-DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Longest Common Subsequence
@@ -218,4 +223,12 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
