@@ -53,6 +53,7 @@
 | [0001-two-sum](https://github.com/raisahibb/practice-DSA/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/raisahibb/practice-DSA/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/raisahibb/practice-DSA/tree/master/0042-trapping-rain-water) |
+| [0152-maximum-product-subarray](https://github.com/raisahibb/practice-DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/raisahibb/practice-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/raisahibb/practice-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/raisahibb/practice-DSA/tree/master/0213-house-robber-ii) |
@@ -132,6 +133,7 @@
 | [0042-trapping-rain-water](https://github.com/raisahibb/practice-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/raisahibb/practice-DSA/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/raisahibb/practice-DSA/tree/master/0091-decode-ways) |
+| [0152-maximum-product-subarray](https://github.com/raisahibb/practice-DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/raisahibb/practice-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/raisahibb/practice-DSA/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
