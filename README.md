@@ -53,6 +53,7 @@
 | [0001-two-sum](https://github.com/raisahibb/practice-DSA/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/raisahibb/practice-DSA/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/raisahibb/practice-DSA/tree/master/0042-trapping-rain-water) |
+| [0051-n-queens](https://github.com/raisahibb/practice-DSA/tree/master/0051-n-queens) |
 | [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/raisahibb/practice-DSA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/raisahibb/practice-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -231,4 +232,12 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/raisahibb/practice-DSA/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/raisahibb/practice-DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
