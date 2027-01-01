@@ -59,6 +59,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/raisahibb/practice-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/raisahibb/practice-DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/raisahibb/practice-DSA/tree/master/0213-house-robber-ii) |
+| [0229-majority-element-ii](https://github.com/raisahibb/practice-DSA/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/raisahibb/practice-DSA/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/raisahibb/practice-DSA/tree/master/0283-move-zeroes) |
 | [0322-coin-change](https://github.com/raisahibb/practice-DSA/tree/master/0322-coin-change) |
@@ -79,6 +80,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/raisahibb/practice-DSA/tree/main/0001-two-sum/) | Easy |
 | [0139-word-break](https://github.com/raisahibb/practice-DSA/tree/master/0139-word-break) |
+| [0229-majority-element-ii](https://github.com/raisahibb/practice-DSA/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/raisahibb/practice-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/raisahibb/practice-DSA/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/raisahibb/practice-DSA/tree/master/0992-subarrays-with-k-different-integers) |
@@ -130,6 +132,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/raisahibb/practice-DSA/tree/master/0015-3sum) |
+| [0229-majority-element-ii](https://github.com/raisahibb/practice-DSA/tree/master/0229-majority-element-ii) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/raisahibb/practice-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Dynamic Programming
 |  |
@@ -191,6 +194,7 @@
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/raisahibb/practice-DSA/tree/master/0229-majority-element-ii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/raisahibb/practice-DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/raisahibb/practice-DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
@@ -240,4 +244,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/raisahibb/practice-DSA/tree/master/0051-n-queens) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/raisahibb/practice-DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
